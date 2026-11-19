@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use SegCT, please cite the associated article."
+title: "SegCT"
+type: software
+license: MIT
+repository-code: "https://github.com/MaramMonshi/SegCT"
+authors:
+  - family-names: "Monshi"
+    given-names: "Maram Mahmoud A."
+preferred-citation:
+  type: article
+  title: "Does Anatomical Text Conditioning Improve Free-Text Segmentation of 3D Chest CT Findings? A Controlled Ablation Study"
+  authors:
+    - family-names: "Monshi"
+      given-names: "Maram Mahmoud A."
+  journal: "Technology and Health Care"
+  year: 2026
